@@ -1,0 +1,1 @@
+# My Global Editor Settings (.editorconfig)
